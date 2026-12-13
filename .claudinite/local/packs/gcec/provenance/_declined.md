@@ -49,3 +49,9 @@
 - **Reason:** no pack prose moved since the 2026-11-29 re-sweep, so the earlier verdicts stand and nothing
   cleared the first gate with a confident see-it-fail fixture.
 - **Actor:** the `claudinite/prose-to-checks-sweep` task.
+
+## 2026-12-13 · declined · the gcec pack re-sweep after the 2026-12-06 re-sweep (#1714)
+- **Source:** the prose-to-checks sweep of #1714, over the gcec pack's RULES.md and skills.
+- **Reason:** no pack prose moved since the 2026-12-06 re-sweep, so the earlier verdicts stand and nothing
+  cleared the first gate with a confident see-it-fail fixture.
+- **Actor:** the `claudinite/prose-to-checks-sweep` task.
