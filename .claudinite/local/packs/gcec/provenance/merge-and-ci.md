@@ -152,3 +152,11 @@
   resting on the fetch-only diff base.
 - **Actor:** Claudinite task rule-revalidation.
 - **Landed:** Refs #1659.
+
+## 2026-12-06 · reworded · Claudinite growth: rule revalidation (Refs #1696)
+- **Source:** a probe in the cloud session: a standalone `sleep 30` was refused with `Blocked:
+  standalone sleep 30. To wait for a condition, use Monitor with an until-loop ... To wait for a
+  command you started, use run_in_background: true.`; foreground `sleep 5` ran.
+- **Reason:** the quoted block message had changed again; the behaviour is unchanged.
+- **Actor:** Claudinite task rule-revalidation.
+- **Landed:** Refs #1696.
