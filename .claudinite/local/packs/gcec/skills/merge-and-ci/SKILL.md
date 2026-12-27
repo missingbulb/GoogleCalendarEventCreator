@@ -49,9 +49,9 @@ all. Open the PR early for those.
   (review the diff, draft the PR body) or end the turn.
 - **Pass `run_in_background: true` on every sleep in that loop, starting with
   the first 5s call — not only once a bare one gets blocked.** The harness
-  accepts a short foreground `sleep` but rejects a standalone `sleep 30`
+  accepts a short foreground `sleep` but, in some sessions, rejects a standalone `sleep 30`
   (`"Blocked: standalone sleep 30. To wait for a condition, use Monitor with an until-loop ... To wait for a command you started, use run_in_background: true."`), so a
-  loop that starts foreground hits the block right at the 30s step and pays a
+  loop that starts foreground can hit the block right at the 30s step and pays a
   failed Bash call plus an unused `ToolSearch` for `Monitor` before recovering
   with the same sleep, backgrounded. Measured identically in three separate
   sessions, always at the same step, always recovered the same way: #892

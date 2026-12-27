@@ -160,3 +160,12 @@
 - **Reason:** the quoted block message had changed again; the behaviour is unchanged.
 - **Actor:** Claudinite task rule-revalidation.
 - **Landed:** Refs #1696.
+
+## 2026-12-27 · reworded · Claudinite growth: rule revalidation (Refs #1751)
+- **Source:** a probe in the cloud session of an unattended run: a standalone foreground `sleep 30`
+  ran to completion twice, unblocked; the earlier sessions' recorded `Blocked: standalone sleep 30`
+  is not reproducible there.
+- **Reason:** the block is not universal across sessions, so the rule now says it happens in some;
+  backgrounding every sleep stays the safe habit.
+- **Actor:** Claudinite task rule-revalidation.
+- **Landed:** Refs #1751.
