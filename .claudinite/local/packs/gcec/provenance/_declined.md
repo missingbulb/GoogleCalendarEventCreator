@@ -62,3 +62,9 @@
   error message (#1699), which is in-flight procedure with no durable artifact. The earlier verdicts stand, and
   nothing cleared the first gate with a confident see-it-fail fixture.
 - **Actor:** the `claudinite/prose-to-checks-sweep` task.
+
+## 2026-12-27 · declined · the gcec pack re-sweep after the 2026-12-20 re-sweep (#1750)
+- **Source:** the prose-to-checks sweep of #1750, over the gcec pack's RULES.md and skills.
+- **Reason:** no local pack prose moved since the 2026-12-20 re-sweep, so the earlier verdicts stand and nothing
+  cleared the first gate with a confident see-it-fail fixture.
+- **Actor:** the `claudinite/prose-to-checks-sweep` task.
